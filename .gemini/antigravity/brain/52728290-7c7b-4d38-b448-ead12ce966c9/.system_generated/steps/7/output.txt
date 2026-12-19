@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+C:/Users/dell/.gemini/antigravity/bin
+C:\Users\dell\AppData\Roaming\Antigravity\bin
+C:\WINDOWS\system32
+C:\WINDOWS
+C:\WINDOWS\System32\Wbem
+C:\WINDOWS\System32\WindowsPowerShell\v1.0\
+C:\WINDOWS\System32\OpenSSH\
+C:\Users\dell\AppData\Local\Microsoft\WindowsApps
+C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin
+C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim
+C:\Users\dell\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\dell\AppData\Local\Microsoft\WindowsApps\winget.exe

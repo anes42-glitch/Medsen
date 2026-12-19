@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                                 
+--------                                                                                                 
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\index.html                                   
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\package.json                                 
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\README.md                                    
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\vite.config.js                               
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\App.jsx                                  
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\main.jsx                                 
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\dashboard\AnalysisPanel.jsx   
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\dashboard\FingerprintRadar.jsx
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\dashboard\ProtocolStepper.jsx 
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\dashboard\SensorCard.jsx      
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\dashboard\TimeSeriesChart.jsx 
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\landing\PodIllustration.jsx   
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\layout\Sidebar.jsx            
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\layout\TopBar.jsx             
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\ui\Badge.jsx                  
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\ui\Button.jsx                 
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\components\ui\Modal.jsx                  
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\data\mockScans.js                        
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\hooks\useSensorStream.js                 
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\pages\CalibrationPage.jsx                
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\pages\DashboardPage.jsx                  
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\pages\HistoryPage.jsx                    
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\pages\LandingPage.jsx                    
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\styles\global.css                        
+C:\Users\dell\.gemini\antigravity\scratch\dr-nose-dashboard\src\styles\variables.css                     
+
+

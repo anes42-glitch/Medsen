@@ -1,0 +1,8 @@
+{
+  "pid": 2288,
+  "httpsPort": 0,
+  "httpPort": 60880,
+  "lsVersion": "2.42.0",
+  "csrfToken": "9fe54311-3edd-4b89-bdc9-81898eca8581",
+  "subclientType": "hub"
+}

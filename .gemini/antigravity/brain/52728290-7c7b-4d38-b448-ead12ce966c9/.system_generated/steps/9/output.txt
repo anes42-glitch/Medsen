@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+Python est introuvable ; ex�cutez sans arguments � installer � partir du Microsoft Store ou d�sactivez ce raccourci dans Param�tres > Applications > param�tres d
+Name                                                                                        
+----                                                                                        
+.copilot                                                                                    
+.gemini                                                                                     
+.thumbnails                                                                                 
+.vscode                                                                                     
+.vscode-shared                                                                              
+3D Objects                                                                                  
+AppData                                                                                     
+Application Data                                                                            
+Contacts                                                                                    
+Cookies                                                                                     
+Desktop                                                                                     
+Documents                                                                                   
+Downloads                                                                                   
+Favorites                                                                                   
+IntelGraphicsProfiles                                                                       
+Links                                                                                       
+Local Settings                                                                              
+Menu Démarrer                                                                               
+Mes documents                                                                               
+MicrosoftEdgeBackups                                                                        
+Modèles                                                                                     
+Music                                                                                       
+OneDrive                                                                                    
+Pictures                                                                                    
+Recent                                                                                      
+Saved Games                                                                                 
+Searches                                                                                    
+SendTo                                                                                      
+Videos                                                                                      
+Voisinage d'impression                                                                      
+Voisinage réseau                                                                            
+NTUSER.DAT                                                                                  
+ntuser.dat.LOG1                                                                             
+ntuser.dat.LOG2                                                                             
+NTUSER.DAT{3bc34ebc-5a81-11ee-9bbd-aa20a10ebeb3}.TxR.0.regtrans-ms                          
+NTUSER.DAT{3bc34ebc-5a81-11ee-9bbd-aa20a10ebeb3}.TxR.1.regtrans-ms                          
+NTUSER.DAT{3bc34ebc-5a81-11ee-9bbd-aa20a10ebeb3}.TxR.2.regtrans-ms                          
+NTUSER.DAT{3bc34ebc-5a81-11ee-9bbd-aa20a10ebeb3}.TxR.blf                                    
+NTUSER.DAT{3bc34ebd-5a81-11ee-9bbd-aa20a10ebeb3}.TM.blf                                     
+NTUSER.DAT{3bc34ebd-5a81-11ee-9bbd-aa20a10ebeb3}.TMContainer00000000000000000001.regtrans-ms
+NTUSER.DAT{3bc34ebd-5a81-11ee-9bbd-aa20a10ebeb3}.TMContainer00000000000000000002.regtrans-ms
+ntuser.ini                                                                                  
+
+

@@ -1,0 +1,76 @@
+/* ==========================================================================
+   Dr. Nose (Drs. Senses Suite) — Clinical Dark Mode Design System
+   ========================================================================== */
+
+:root {
+  /* Surface Hierarchy — Low-glare slate tones */
+  --bg-canvas: #060913;
+  --bg-surface: #0F172A;
+  --bg-elevated: #162033;
+  --bg-surface-hover: #131D33;
+  --bg-inset: #090E1B;
+
+  /* Borders & Dividers */
+  --border-subtle: #1E293B;
+  --border-strong: #2B3B54;
+  --border-active: rgba(56, 189, 248, 0.45);
+
+  /* Typography Palette */
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --text-dim: #475569;
+
+  /* Strict Semantic Status Palette */
+  --status-healthy: #10B981;
+  --status-healthy-bg: rgba(16, 185, 129, 0.12);
+  --status-healthy-border: rgba(16, 185, 129, 0.32);
+
+  --status-active: #38BDF8;
+  --status-active-bg: rgba(56, 189, 248, 0.12);
+  --status-active-border: rgba(56, 189, 248, 0.35);
+
+  --status-warning: #F59E0B;
+  --status-warning-bg: rgba(245, 158, 11, 0.12);
+  --status-warning-border: rgba(245, 158, 11, 0.35);
+
+  --status-alert: #EF4444;
+  --status-alert-bg: rgba(239, 68, 68, 0.12);
+  --status-alert-border: rgba(239, 68, 68, 0.35);
+
+  /* Multi-Channel Chart Palette (distinct, clinical, color-blind aware) */
+  --ch-mq135: #38BDF8;
+  --ch-mq3: #10B981;
+  --ch-mq138: #F59E0B;
+  --ch-mq2: #A78BFA;
+  --ch-bme680: #F472B6;
+
+  /* Font Families */
+  --font-sans: 'Inter', 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii & Layout */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  --sidebar-width: 244px;
+  --sidebar-collapsed: 72px;
+  --topbar-height: 60px;
+
+  /* Shadows */
+  --shadow-panel: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(2, 6, 23, 0.45);
+  --shadow-elevated: 0 10px 30px rgba(2, 6, 23, 0.65);
+}
+
+/* Tabular numerals for zero horizontal jitter on live telemetry packets */
+.tabular-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
